@@ -1,7 +1,9 @@
 {
   "note": "Giảm xuống 100 ảnh mô phỏng để so sánh ảnh hưởng của số lượng synthetic lên AP50 ảnh thật.",
   "real": 1,
-  "synth": {"count": 100},
+  "synth": {
+    "count": 100
+  },
   "augment": {},
   "offline": {},
   "iterations": 400,

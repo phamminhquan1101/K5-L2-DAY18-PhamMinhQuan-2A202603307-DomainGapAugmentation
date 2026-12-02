@@ -1,9 +1,20 @@
 {
   "note": "Dùng style transfer FDA để thu hẹp khoảng cách màu sắc giữa ảnh synthetic và ảnh thật.",
   "real": 2,
-  "synth": {"count": 150},
-  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.7, "hsv_v": 0.4},
-  "offline": {"copies": 1, "style": "fda", "apply_to": "synth"},
+  "synth": {
+    "count": 150
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4
+  },
+  "offline": {
+    "copies": 1,
+    "style": "fda",
+    "apply_to": "synth"
+  },
   "iterations": 400,
   "imgsz": 480,
   "freeze": 10
